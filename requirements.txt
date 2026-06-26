@@ -1,0 +1,7 @@
+sqlalchemy
+redis
+faker
+passlib
+bcrypt
+tabulate
+pytest
